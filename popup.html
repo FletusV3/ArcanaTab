@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Добавить в ArcanaTab</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup-bg"></div>
+  <div class="tarot-popup">
+    <div class="popup-header">
+      <h1>ЗАПЕЧАТЛЕТЬ АРКАН</h1>
+    </div>
+
+    <form id="popup-form">
+      <div class="field">
+        <label for="p-title">Название</label>
+        <input id="p-title" type="text" required placeholder="Название сайта" />
+      </div>
+
+      <div class="field">
+        <label for="p-url">Ссылка</label>
+        <input id="p-url" type="url" required placeholder="https://..." />
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="p-page">Вкладка</label>
+          <select id="p-page"></select>
+        </div>
+        <div class="field">
+          <label for="p-board">Доска</label>
+          <select id="p-board"></select>
+        </div>
+      </div>
+
+      <div class="popup-footer">
+        <span id="p-status" class="status-msg"></span>
+        <button type="submit" class="btn-gold">Добавить</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="default_data.js"></script>
+  <script src="storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

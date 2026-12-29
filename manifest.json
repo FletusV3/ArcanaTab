@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "ArcanaTab — Умные закладки",
+  "version": "1.1.0",
+  "description": "Стартовая страница со списками закладок в стиле карт Таро, drag-and-drop и синхронизацией через аккаунт Chrome.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4xXizMolyMzJuqvKiDBRwcLf4BTuBdL9jWjTSVY5eqBkujaNVgGFJPLpK8BJIYlso68OO7yTfh2q46bjmzVfzJbfZMonZiwazyoUAMriHq5hl8R1z/YzrpneVWL5dU5dJ44KUGv44/+eqrux3GZUSO+RWtjmDf4Ndflx7EgH8N2qxxmILw9dyjuVOErpilDlHrfNl2+EtcZvoq1i+s1lVu3boQS3xjxOgRAKY++btvFZ9QE+y5+WXq2Plct2meauG8L7ivqQyoxH3Er0hgge1fL6LsIVfQDToCp38nYOT+o5wWPzcYI1apnQCqQ+F7Iqr/CcBxqlONOZkL78USgSowIDAQAB",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "icons": {
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Добавить сайт в ArcanaTab",
+    "default_icon": {
+      "128": "icon128.png"
+    }
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  }
+}
